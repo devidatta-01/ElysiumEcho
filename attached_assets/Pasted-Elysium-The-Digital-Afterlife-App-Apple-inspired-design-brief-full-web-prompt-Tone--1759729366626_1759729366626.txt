@@ -1,0 +1,222 @@
+Elysium — The Digital Afterlife App”
+
+(Apple-inspired design brief + full web prompt)
+
+
+---
+
+Tone & Feel
+
+Create a minimal, emotionally resonant, and timeless website inspired by Apple’s design language — think clean typography, white space, cinematic gradients, soft motion, and emotional storytelling.
+
+The goal: make the concept of “Digital Afterlife” feel beautiful, comforting, and empowering, not dark or tech-heavy.
+
+
+---
+
+Website Goal
+
+Present Elysium — a digital afterlife management platform that helps users:
+
+Securely store and transfer their digital assets, memories, and messages.
+
+Create an interactive legacy for loved ones.
+
+Automate digital estate management after death.
+
+
+The site should communicate trust, elegance, emotion, and innovation.
+
+
+---
+
+Page Structure & Design Directions
+
+1.⁠ ⁠Hero Section
+
+Visual: Subtle gradient background (silver-white to soft blue or pale lavender). Floating particles or faint light orbs (symbolizing memories).
+Headline:
+
+	⁠“Live Forever Through What You Leave Behind.”
+Subtext:
+A secure, human way to preserve your digital legacy, automate your estate, and share memories that outlast time.
+CTA Buttons:
+
+
+
+Primary: “Start Your Legacy”
+
+Secondary: “Watch the Story”
+(use rounded corners, soft shadow, minimalist iconography)
+
+
+
+---
+
+2.⁠ ⁠Experience Section (Emotion + Simplicity)
+
+Headline:
+
+	⁠“A Simple Way to Prepare for What Matters Most.”
+Visual Layout:
+3 minimal panels with smooth scroll animations:
+1️⃣ Digital Vault — store passwords, documents, and messages securely.
+2️⃣ Legacy Timeline — auto-curated life story for loved ones.
+3️⃣ AI Heir — an optional memory interface that shares your voice, values, and guidance.
+
+
+
+Typography: San Francisco Pro Display / Helvetica Neue, light gray text, large white margins.
+Subtle animations: fade-ins, parallax scroll.
+
+
+---
+
+3.⁠ ⁠Trust Section (Security + Transparency)
+
+Headline:
+
+	⁠“Protected by Design.”
+Copy:
+Every memory, message, and file you store is encrypted end-to-end.
+Only your verified heirs can unlock what you choose to share.
+Visuals: Clean lock icon animation or soft 3D visualization of a secure vault.
+Accent color: soft metallic blue or graphite gray.
+
+
+
+
+---
+
+4.⁠ ⁠Emotional Section (Legacy & Connection)
+
+Headline:
+
+	⁠“Because Goodbye Shouldn’t Mean Forgotten.”
+Show a cinematic full-width photo of hands holding a phone showing a “Message from Dad – Recorded 2025.”
+Minimal copy overlay:
+“Leave birthday wishes, advice, or your story.
+Share love that lives beyond time.”
+
+
+
+Soft background music (optional), with fade transitions.
+
+
+---
+
+5.⁠ ⁠Features Grid (Clarity + Simplicity)
+
+Digital Will Generator
+
+Crypto & Account Executor
+
+Memory Capsule Creator
+
+AI Legacy Avatar (Optional)
+
+Legal Compliance Engine
+
+
+Each in its own white card, small shadow, thin border, minimalist icons.
+Hover effect: slight lift & shadow deepen (Apple’s subtle depth cues).
+
+
+---
+
+6.⁠ ⁠Pricing Section
+
+Simple two-tier design (center aligned):
+
+Free – For basic vault + memory storage.
+
+Pro ($9.99/month) – Includes full legacy automation and AI companion.
+
+
+Light gradient background (silver to white), elegant typography, transparent pricing boxes.
+
+
+---
+
+7.⁠ ⁠Closing Section (Emotional CTA)
+
+Visual: A slow video background of sunrise over ocean (symbolizing continuity).
+Headline:
+
+	⁠“Your Story Deserves to Outlive You.”
+CTA:
+“Begin Today.”
+Subtext: Private. Secure. Forever.
+
+
+
+Footer: minimalist, centered Apple-like — logo, terms, privacy, contact.
+
+
+---
+
+Color Palette
+
+Background: #FAFAFA (soft white), #F3F4F6 (light gray)
+
+Accent: #007AFF (Apple blue) or #7E5BEF (modern lavender)
+
+Text: #111827 (deep gray)
+
+Gradient: from white → faint sky blue or silver tone
+
+
+
+---
+
+Typography
+
+Primary: San Francisco Pro Display (Apple default)
+
+Secondary: Helvetica Neue
+
+Headline Weight: 600
+
+Body Weight: 300–400
+
+Tracking: +2% for airiness
+
+
+
+---
+
+Micro-Interactions
+
+Smooth fade transitions
+
+Subtle parallax on scroll
+
+Button hover glow (Apple-style blue)
+
+Minimal sound feedback on CTA (optional)
+
+
+
+---
+
+Overall Brand Emotion
+
+Serenity over futurism
+
+Comfort over complexity
+
+Emotion over technology
+
+
+
+---
+
+Tagline Ideas
+
+“Digital Peace of Mind.”
+
+“Leave More Than Memories.”
+
+“Technology That Remembers You.”
+
+“Because Legacy Should Feel Human
